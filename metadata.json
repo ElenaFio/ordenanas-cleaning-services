@@ -1,0 +1,6 @@
+{
+  "name": "Ordenana's Cleaning Services",
+  "description": "Commercial and janitorial cleaning services across California with over 30 years of certified experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
